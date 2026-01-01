@@ -49,7 +49,7 @@ class MainActivity : ComponentActivity() {
                                 horizontalArrangement = Arrangement.Absolute.SpaceAround
                             ) {
                                 IconButton(onClick = {
-                                    navController.navigate("translate") {
+                                    navController.navigate(Screen.HomeScreen.route) {
                                         launchSingleTop = true
                                     }
                                 }, modifier = Modifier
@@ -58,7 +58,7 @@ class MainActivity : ComponentActivity() {
                                     Icon(Icons.Default.Edit, "번역")
                                 }
                                 IconButton(onClick = {
-                                    navController.navigate("prompt") {
+                                    navController.navigate(Screen.TemplateScreen.route) {
                                         launchSingleTop = true
                                     }
                                 }, modifier = Modifier
@@ -71,7 +71,7 @@ class MainActivity : ComponentActivity() {
                                     )
                                 }
                                 IconButton(onClick = {
-                                    navController.navigate("settings") {
+                                    navController.navigate(Screen.SettingScreen.route) {
                                         launchSingleTop = true
                                     }
                                 }, modifier = Modifier
